@@ -10,11 +10,54 @@ Saber sobre  Git e aplicá-los em um fluxo de trabalho real, com exemplos práti
 
 ---
 
-### 1. GitFluence
-Site para ajudar a jerar sites de Git.
+### 1. Clonagem e Configuração
+Colnagem um processo de copiar um repositório  do (GitHub) para o seu computador.
+Etapas 
+
+ 1- Etapas:
+ 
+Enviar o Branch para o GitHub	Digite: 
+
+git push -u origin documentacao-colaboracao.	Envia o novo branch para o repositório GitHub.
+Ver Branches	Digite:
+
+git branch -a. Mostrando todos os branches locais e remotos.
+
+Ver Status dos Arquivos	Digite:
+
+git status	Verifica o que mudou no seu repositório arquivos modificados, adicionados ou não rastreados.
+
+2- Adicione as seções sobre:
+Como integrar o Git Local ao GitHub: (Comandos de clone, add, commit, push).
+
+Ex:
+```bash
+git add .
+```
+3- Criar um commit
+
+Crie um snapshot das alterações feitas (uma versão salva do projeto):
+
+Ex:
+
+```
+git commit -m "mensagem explicando as alterações"
+```
+4- Enviar as alterações para o GitHub
+
+Envie suas alterações locais para o repositório remoto:
+Ex:
+
+```
+git push origin <nome-do-branch>
+```
+
+### 2. GitFluence
+Site para ajudar pessoas em codigos Git, servindo como um assistente de linha de comandos.
+
+Ex:
 
 <img width="258" height="63" alt="image" src="https://github.com/user-attachments/assets/64535d9a-943d-4abc-9aab-521332c06390" />
-
 
 
 
