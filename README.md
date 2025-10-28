@@ -266,4 +266,90 @@ git show HEAD
 
 
 ### 20. Psso 3 Integração e Colaboração
+1. Clonar o Repositório
 
+
+
+Use o comando abaixo para baixar o projeto do GitHub para o seu computador:
+
+git clone https://github.com/usuario/nome-do-repositorio.git
+
+
+
+
+Esse comando cria uma cópia completa do projeto localmente, com todos os arquivos e histórico.
+
+2. Verificar o Status
+
+
+
+Entre na pasta do projeto e veja o que mudou:
+```bash
+cd nome-do-repositorio
+git status
+```
+
+
+
+O Git mostrará quais arquivos foram alterados, criados ou removidos.
+
+3. Adicionar Arquivos (Preparar para Commit)
+
+
+
+Adicione os arquivos que você quer salvar:
+```bash
+git add nome-do-arquivo
+```
+
+
+
+Ou, para adicionar todos de uma vez:
+
+git add .
+
+
+
+
+Isso coloca as mudanças na área de preparação (staging).
+
+4. Criar um Commit (Salvar Mudanças Locais)
+
+
+
+Crie um “checkpoint” com uma mensagem explicando a mudança:
+```bash
+git commit -m "Descrição curta e clara da alteração"
+```
+
+
+
+Exemplo:
+
+git commit -m "Adiciona nova seção de documentação no README"
+
+5. Enviar para o GitHub (Push)
+
+
+
+Depois de salvar localmente, envie para o repositório remoto:
+```bash
+git push origin main
+```
+
+
+
+Esse comando envia seus commits locais para o GitHub.
+
+ 6. Atualizar o Projeto (Pull)
+
+
+
+Antes de começar a fazer novas alterações, atualize seu repositório local:
+```bash
+git pull origin main
+```
+
+
+
+Assim você garante que está trabalhando com a versão mais recente e evita conflitos.
